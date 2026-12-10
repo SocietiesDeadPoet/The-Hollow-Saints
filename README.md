@@ -1,1 +1,4 @@
-# The-Hollow-Saints
+# The Hollow Saints — solo demo 1.0
+Extract the ZIP and open index.html in a modern browser. No server or API key required. For public hosting, upload these files to a new repository and enable GitHub Pages from the main branch root. The creator must create the repository and configure Pages. No existing repositories were changed.
+
+The demo uses a limited keyword-based GM, not an AI service. It includes the Velvet Alibi encounter, character creation with 96 attribute points, OC image upload, real D20 checks, NPC reputation, inventory, browser saves, JSON import/export, comic storyboard prompt and finished-page upload, and downloadable feedback. Existing user artwork provides the visual assets; no new comic illustrations are generated automatically. Other establishments are lore only. No multiplayer or external feedback service. Publicly hosted source contains all included lore. Uploaded player images are stored locally and included in exported saves. Do not distribute saves containing private images without consent.
